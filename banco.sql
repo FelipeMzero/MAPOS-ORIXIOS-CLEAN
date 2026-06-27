@@ -1,4 +1,4 @@
-﻿-- MariaDB dump 10.19  Distrib 10.4.32-MariaDB, for Win64 (AMD64)
+-- MariaDB dump 10.19  Distrib 10.4.32-MariaDB, for Win64 (AMD64)
 --
 -- Host: localhost    Database: mapos
 -- ------------------------------------------------------
@@ -14,6 +14,16 @@
 /*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
 /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Current Database: `mapos`
+--
+
+/*!40000 DROP DATABASE IF EXISTS `mapos`*/;
+
+CREATE DATABASE /*!32312 IF NOT EXISTS*/ `mapos` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci */;
+
+USE `mapos`;
 
 --
 -- Table structure for table `anexos`
@@ -177,7 +187,7 @@ CREATE TABLE `ci_sessions` (
 
 LOCK TABLES `ci_sessions` WRITE;
 /*!40000 ALTER TABLE `ci_sessions` DISABLE KEYS */;
-INSERT INTO `ci_sessions` VALUES ('proi62k7j2r3qkgnqr7iu7qsaak435mv','::1',1782506885,'__ci_last_regenerate|i:1782506885;'),('shf6rpdak2uo4e0daupk7nplle9ndpf1','::1',1782507203,'__ci_last_regenerate|i:1782507203;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('56m1kpan65bi0h4ljfi298hvk6jaac15','::1',1782506998,'__ci_last_regenerate|i:1782506998;'),('53puvluqv0sp6nhpsa7hgurpuvc7jk3f','::1',1782507008,'__ci_last_regenerate|i:1782507008;'),('60b5o0peitoi9s1k3cphhlh379qvjvlf','::1',1782507504,'__ci_last_regenerate|i:1782507504;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('3oi30cr49cnrpglmei25kn4t3t3sav0f','::1',1782507834,'__ci_last_regenerate|i:1782507834;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('jc1feeatrlomji6deem7nq9r73nq06jj','::1',1782508215,'__ci_last_regenerate|i:1782508215;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;success|s:51:\"Configura├º├Áes do sistema atualizadas com sucesso!\";__ci_vars|a:1:{s:7:\"success\";s:3:\"old\";}'),('ihdrc94js63h8r7klti7upanclacbqnr','::1',1782508582,'__ci_last_regenerate|i:1782508582;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('1av2bqtsctq15sbb7q5ban56lg8gc3un','::1',1782508929,'__ci_last_regenerate|i:1782508929;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('tplqr993vpg4i7qtbovbk0g5s6v80ig5','::1',1782510545,'__ci_last_regenerate|i:1782510545;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('0qjriplcrv3av54t3iu3nq13ila74ut7','::1',1782510871,'__ci_last_regenerate|i:1782510871;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('iuci9jlvq95tj2vhmk00c8b1frm61juh','::1',1782511322,'__ci_last_regenerate|i:1782511322;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('kcgheon50971h8qk3kcvoj8e3krf7gug','::1',1782511679,'__ci_last_regenerate|i:1782511679;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('tkoerulo6n7hfbahq2rvgthhcuaj410c','::1',1782512099,'__ci_last_regenerate|i:1782512099;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('ui6ref6fh0th7fpmjkeomb7jgh1q310p','::1',1782512447,'__ci_last_regenerate|i:1782512447;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('g9d1ngs3crchn0hpm10opn2b4meq4thn','::1',1782512884,'__ci_last_regenerate|i:1782512884;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('q0i92gtiubvbmdqb1l6q47lr66m9b0tb','::1',1782513382,'__ci_last_regenerate|i:1782513382;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('s1vm5hjqbfml3n55b1bta0hbtohrvi4f','::1',1782513704,'__ci_last_regenerate|i:1782513704;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('4aebjcdfve2visa81aignps2sidl1bbe','::1',1782514022,'__ci_last_regenerate|i:1782514022;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('f9ssa3fvrl4uj5712nt6up6588trej3u','::1',1782517224,'__ci_last_regenerate|i:1782517224;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('8oe000mnef04knu3416g3f1lkusju308','::1',1782517541,'__ci_last_regenerate|i:1782517541;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('plm40646jd4qeie14uuoa2h99jplslcj','::1',1782517243,'__ci_last_regenerate|i:1782517243;'),('qs8jeliu3ns2aeg56gjhgsdqv3qkdumg','::1',1782517254,'__ci_last_regenerate|i:1782517254;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('gm97ov004rr4fq4aec6k21hrrfnqe2gr','::1',1782517864,'__ci_last_regenerate|i:1782517859;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('001kibq1c2mu9tbggv360bhkliqdeje0','::1',1782517859,'__ci_last_regenerate|i:1782517859;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;');
+INSERT INTO `ci_sessions` VALUES ('proi62k7j2r3qkgnqr7iu7qsaak435mv','::1',1782506885,'__ci_last_regenerate|i:1782506885;'),('shf6rpdak2uo4e0daupk7nplle9ndpf1','::1',1782507203,'__ci_last_regenerate|i:1782507203;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('56m1kpan65bi0h4ljfi298hvk6jaac15','::1',1782506998,'__ci_last_regenerate|i:1782506998;'),('53puvluqv0sp6nhpsa7hgurpuvc7jk3f','::1',1782507008,'__ci_last_regenerate|i:1782507008;'),('60b5o0peitoi9s1k3cphhlh379qvjvlf','::1',1782507504,'__ci_last_regenerate|i:1782507504;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('3oi30cr49cnrpglmei25kn4t3t3sav0f','::1',1782507834,'__ci_last_regenerate|i:1782507834;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('jc1feeatrlomji6deem7nq9r73nq06jj','::1',1782508215,'__ci_last_regenerate|i:1782508215;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;success|s:51:\"Configurações do sistema atualizadas com sucesso!\";__ci_vars|a:1:{s:7:\"success\";s:3:\"old\";}'),('ihdrc94js63h8r7klti7upanclacbqnr','::1',1782508582,'__ci_last_regenerate|i:1782508582;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('1av2bqtsctq15sbb7q5ban56lg8gc3un','::1',1782508929,'__ci_last_regenerate|i:1782508929;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('tplqr993vpg4i7qtbovbk0g5s6v80ig5','::1',1782510545,'__ci_last_regenerate|i:1782510545;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('0qjriplcrv3av54t3iu3nq13ila74ut7','::1',1782510871,'__ci_last_regenerate|i:1782510871;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('iuci9jlvq95tj2vhmk00c8b1frm61juh','::1',1782511322,'__ci_last_regenerate|i:1782511322;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('kcgheon50971h8qk3kcvoj8e3krf7gug','::1',1782511679,'__ci_last_regenerate|i:1782511679;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('tkoerulo6n7hfbahq2rvgthhcuaj410c','::1',1782512099,'__ci_last_regenerate|i:1782512099;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('ui6ref6fh0th7fpmjkeomb7jgh1q310p','::1',1782512447,'__ci_last_regenerate|i:1782512447;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('g9d1ngs3crchn0hpm10opn2b4meq4thn','::1',1782512884,'__ci_last_regenerate|i:1782512884;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('q0i92gtiubvbmdqb1l6q47lr66m9b0tb','::1',1782513382,'__ci_last_regenerate|i:1782513382;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('s1vm5hjqbfml3n55b1bta0hbtohrvi4f','::1',1782513704,'__ci_last_regenerate|i:1782513704;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('4aebjcdfve2visa81aignps2sidl1bbe','::1',1782514022,'__ci_last_regenerate|i:1782514022;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('f9ssa3fvrl4uj5712nt6up6588trej3u','::1',1782517224,'__ci_last_regenerate|i:1782517224;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('8oe000mnef04knu3416g3f1lkusju308','::1',1782517541,'__ci_last_regenerate|i:1782517541;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('plm40646jd4qeie14uuoa2h99jplslcj','::1',1782517243,'__ci_last_regenerate|i:1782517243;'),('qs8jeliu3ns2aeg56gjhgsdqv3qkdumg','::1',1782517254,'__ci_last_regenerate|i:1782517254;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('gm97ov004rr4fq4aec6k21hrrfnqe2gr','::1',1782520061,'__ci_last_regenerate|i:1782520061;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('001kibq1c2mu9tbggv360bhkliqdeje0','::1',1782517859,'__ci_last_regenerate|i:1782517859;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('b0q3dkdjrf6k006okrpd36klhd1rt4mj','::1',1782520503,'__ci_last_regenerate|i:1782520503;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('5sbcqnj3unkm71eac6mtm16nfngmu2mh','::1',1782520503,'__ci_last_regenerate|i:1782520503;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('mdo6bg8mcea7vg18db39jloe8v2i0mr9','::1',1782575191,'__ci_last_regenerate|i:1782575191;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('09nv4js4in0blfu2d91dl5habrmfb3ea','::1',1782570288,'__ci_last_regenerate|i:1782570288;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;'),('6d9s2s246h6g9lbaht8o0jdudcge0b8d','::1',1782575191,'__ci_last_regenerate|i:1782575191;nome_admin|s:5:\"Admin\";email_admin|s:15:\"admin@admin.com\";url_image_user_admin|N;id_admin|s:1:\"1\";permissao|s:1:\"1\";logado|b:1;');
 /*!40000 ALTER TABLE `ci_sessions` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -210,7 +220,7 @@ CREATE TABLE `clientes` (
   `complemento` varchar(45) DEFAULT NULL,
   `fornecedor` tinyint(1) NOT NULL DEFAULT 0,
   PRIMARY KEY (`idClientes`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -219,6 +229,7 @@ CREATE TABLE `clientes` (
 
 LOCK TABLES `clientes` WRITE;
 /*!40000 ALTER TABLE `clientes` DISABLE KEYS */;
+INSERT INTO `clientes` VALUES (1,NULL,'João da Silva','Masculino',1,'123.456.789-00','(93) 99123-4567','(93) 99123-4567','joao.silva@email.com','$2y$12$i8KPRXBqAZN2NIm15Scm7.CfP2140HQd.2XEETj3UndfyO4HdDcni','2026-06-27','Rua das Flores','123','Fátima','Oriximiná','PA','68270-000',NULL,NULL,0),(2,NULL,'Maria Souza de Oliveira','Feminino',0,'98.765.432/0001-00','(93) 3544-5678','(93) 99876-5432','contato@mariasouza.com','$2y$12$FxdPIm0zUNtqvzG/goX.Buegao0/2u0CvFtmSzozpgFIVBRAjXOj2','2026-06-27','Travessa Santo Antônio','456','Santana','Oriximiná','PA','68270-000',NULL,NULL,0);
 /*!40000 ALTER TABLE `clientes` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -241,7 +252,7 @@ CREATE TABLE `cobrancas` (
   `payment_url` varchar(255) DEFAULT NULL,
   `request_delivery_address` varchar(64) DEFAULT NULL,
   `status` varchar(36) NOT NULL,
-  `total` varchar(15) DEFAULT NULL,
+  `total` decimal(10,2) DEFAULT 0.00,
   `barcode` varchar(255) NOT NULL,
   `link` varchar(255) NOT NULL,
   `payment_gateway` varchar(255) DEFAULT NULL,
@@ -291,7 +302,7 @@ CREATE TABLE `configuracoes` (
 
 LOCK TABLES `configuracoes` WRITE;
 /*!40000 ALTER TABLE `configuracoes` DISABLE KEYS */;
-INSERT INTO `configuracoes` VALUES (2,'app_name','Orixi-OS'),(3,'app_theme','white'),(4,'per_page','10'),(5,'os_notification','cliente'),(6,'control_estoque','1'),(7,'notifica_whats','Prezado(a), {CLIENTE_NOME} a OS de n┬║ {NUMERO_OS} teve o status alterado para: {STATUS_OS} segue a descri├º├úo {DESCRI_PRODUTOS} com valor total de {VALOR_OS}! Para mais informa├º├Áes entre em contato conosco. Atenciosamente, {EMITENTE} {TELEFONE_EMITENTE}.'),(8,'control_baixa','0'),(9,'control_editos','1'),(10,'control_datatable','1'),(11,'pix_key',''),(12,'os_status_list','[\"Aberto\",\"Or\\u00e7amento\",\"Negocia\\u00e7\\u00e3o\",\"Aprovado\",\"Aguardando Pe\\u00e7as\",\"Em Andamento\",\"Finalizado\",\"Faturado\",\"Cancelado\"]'),(13,'control_edit_vendas','1'),(14,'email_automatico','1'),(15,'control_2vias','0');
+INSERT INTO `configuracoes` VALUES (2,'app_name','OrixiOs'),(3,'app_theme','white'),(4,'per_page','10'),(5,'os_notification','cliente'),(6,'control_estoque','1'),(7,'notifica_whats','Prezado(a), {CLIENTE_NOME} a OS de nº {NUMERO_OS} teve o status alterado para: {STATUS_OS} segue a descrição {DESCRI_PRODUTOS} com valor total de {VALOR_OS}! Para mais informações entre em contato conosco. Atenciosamente, {EMITENTE} {TELEFONE_EMITENTE}.'),(8,'control_baixa','0'),(9,'control_editos','1'),(10,'control_datatable','1'),(11,'pix_key',''),(12,'os_status_list','[\"Aberto\",\"Or\\u00e7amento\",\"Negocia\\u00e7\\u00e3o\",\"Aprovado\",\"Aguardando Pe\\u00e7as\",\"Em Andamento\",\"Finalizado\",\"Faturado\",\"Cancelado\"]'),(13,'control_edit_vendas','1'),(14,'email_automatico','1'),(15,'control_2vias','0');
 /*!40000 ALTER TABLE `configuracoes` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -416,6 +427,7 @@ CREATE TABLE `emitente` (
 
 LOCK TABLES `emitente` WRITE;
 /*!40000 ALTER TABLE `emitente` DISABLE KEYS */;
+INSERT INTO `emitente` VALUES (1,'OrixiOs Serviþos de Tecnologia LTDA','12.345.678/0001-90','','111.222.333.444','Avenida Principal','1000','Centro','Oriximiná','PA','(93) 3544-1234','contato@orixios.com.br','','68270-000');
 /*!40000 ALTER TABLE `emitente` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -584,7 +596,7 @@ DROP TABLE IF EXISTS `lancamentos`;
 CREATE TABLE `lancamentos` (
   `idLancamentos` int(11) NOT NULL AUTO_INCREMENT,
   `descricao` varchar(255) DEFAULT NULL,
-  `valor` decimal(10,2) DEFAULT 0.00,
+  `valor` decimal(10,2) NOT NULL DEFAULT 0.00,
   `desconto` decimal(10,2) DEFAULT 0.00,
   `valor_desconto` decimal(10,2) DEFAULT 0.00,
   `tipo_desconto` varchar(8) DEFAULT NULL,
@@ -637,7 +649,7 @@ CREATE TABLE `logs` (
   `hora` time DEFAULT NULL,
   `ip` varchar(45) DEFAULT NULL,
   PRIMARY KEY (`idLogs`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -646,6 +658,7 @@ CREATE TABLE `logs` (
 
 LOCK TABLES `logs` WRITE;
 /*!40000 ALTER TABLE `logs` DISABLE KEYS */;
+INSERT INTO `logs` VALUES (1,'Admin','Efetuou login no sistema','2026-06-27','11:24:47','::1');
 /*!40000 ALTER TABLE `logs` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -692,7 +705,7 @@ CREATE TABLE `migrations` (
 
 LOCK TABLES `migrations` WRITE;
 /*!40000 ALTER TABLE `migrations` DISABLE KEYS */;
-INSERT INTO `migrations` VALUES (20210125173741);
+INSERT INTO `migrations` VALUES (20240503170400);
 /*!40000 ALTER TABLE `migrations` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -749,7 +762,7 @@ CREATE TABLE `msg_templates` (
 
 LOCK TABLES `msg_templates` WRITE;
 /*!40000 ALTER TABLE `msg_templates` DISABLE KEYS */;
-INSERT INTO `msg_templates` VALUES (7,'Cadastro de Cliente','Confirmacao','Ol├í, *{nome_cliente}*! Seja bem-vindo(a) ├á *{empresa}*!\n\nSeu cadastro foi realizado com sucesso em nossa base de clientes.\n\nEstamos ├á disposi├º├úo para qualquer d├║vida ou servi├ºo que precisar.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(8,'Ordem de Servi├ºo Iniciada','Confirmacao','Ol├í, *{nome_cliente}*!\n\nSua *Ordem de Servi├ºo n┬║ {num_os}* foi iniciada!\n\n*T├®cnico respons├ível:* {tecnico}\n*Data de abertura:* {data_hora}\n\nAcompanharemos seu atendimento e avisaremos quando houver novidades.\n\nQualquer d├║vida, entre em contato conosco.\n\n*{empresa}*','{nome_cliente},{num_os},{tecnico},{data_hora},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(9,'Ordem de Servi├ºo Finalizada','Cobranca','Ol├í, *{nome_cliente}*!\n\nSua *Ordem de Servi├ºo n┬║ {num_os}* foi *conclu├¡da com sucesso*!\n\n*Valor total:* {valor}\n\nClique no link abaixo para realizar o pagamento:\n{link_cobranca}\n\nAceitamos PIX, Cart├úo de Cr├®dito e Boleto.\n\nAgradecemos a prefer├¬ncia! Em caso de d├║vidas, estamos ├á disposi├º├úo.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{num_os},{valor},{link_cobranca},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(10,'Aviso Importante','Informativo','*Aviso Importante* - *{empresa}*\n\nOl├í, *{nome_cliente}*!\n\nGostar├¡amos de comunicar uma informa├º├úo importante sobre nossos servi├ºos.\n\nFique atento ├ás nossas atualiza├º├Áes e n├úo hesite em entrar em contato caso precise de suporte.\n\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(11,'Promo├º├úo Especial','Promocao','*PROMO├ç├âO ESPECIAL*\n\nOl├í, *{nome_cliente}*!\n\nTemos uma oferta exclusiva para voc├¬!\n\nN├úo perca essa oportunidade de aproveitar nossos melhores pre├ºos e condi├º├Áes.\n\nEntre em contato agora mesmo e garanta a sua!\n\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(12,'Lembrete de Cobran├ºa','Cobranca','*Lembrete de Pagamento*\n\nOl├í, *{nome_cliente}*!\n\nIdentificamos que o pagamento referente ├á *OS n┬║ {num_os}* no valor de *{valor}* ainda est├í em aberto.\n\nAcesse o link abaixo para pagar:\n{link_cobranca}\n\nAceitamos PIX, Cart├úo de Cr├®dito e Boleto.\n\nCaso j├í tenha efetuado o pagamento, por favor desconsidere esta mensagem.\n\nD├║vidas? Estamos ├á disposi├º├úo!\n\n*{empresa}*','{nome_cliente},{num_os},{valor},{link_cobranca},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(13,'Pagamento Confirmado','Confirmacao','*Pagamento Confirmado*\n\nOl├í, *{nome_cliente}*!\n\nO pagamento da sua *Ordem de Servi├ºo n┬║ {num_os}* no valor de *{valor}* foi *confirmado com sucesso*!\n\nAgradecemos pela prefer├¬ncia e confian├ºa em nossos servi├ºos.\n\nQualquer d├║vida, estamos ├á disposi├º├úo.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{num_os},{valor},{data_hora},{empresa}','2026-06-26 19:11:21','2026-06-26 20:44:58');
+INSERT INTO `msg_templates` VALUES (7,'Cadastro de Cliente','Confirmacao','Olá, *{nome_cliente}*! Seja bem-vindo(a) à *{empresa}*!\n\nSeu cadastro foi realizado com sucesso em nossa base de clientes.\n\nEstamos à disposição para qualquer dúvida ou serviço que precisar.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(8,'Ordem de Serviço Iniciada','Confirmacao','Olá, *{nome_cliente}*!\n\nSua *Ordem de Serviço nº {num_os}* foi iniciada!\n\n*Técnico responsável:* {tecnico}\n*Data de abertura:* {data_hora}\n\nAcompanharemos seu atendimento e avisaremos quando houver novidades.\n\nQualquer dúvida, entre em contato conosco.\n\n*{empresa}*','{nome_cliente},{num_os},{tecnico},{data_hora},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(9,'Ordem de Serviço Finalizada','Cobranca','Olá, *{nome_cliente}*!\n\nSua *Ordem de Serviço nº {num_os}* foi *concluída com sucesso*!\n\n*Valor total:* {valor}\n\nClique no link abaixo para realizar o pagamento:\n{link_cobranca}\n\nAceitamos PIX, Cartão de Crédito e Boleto.\n\nAgradecemos a preferência! Em caso de dúvidas, estamos à disposição.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{num_os},{valor},{link_cobranca},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(10,'Aviso Importante','Informativo','*Aviso Importante* - *{empresa}*\n\nOlá, *{nome_cliente}*!\n\nGostaríamos de comunicar uma informação importante sobre nossos serviços.\n\nFique atento às nossas atualizações e não hesite em entrar em contato caso precise de suporte.\n\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(11,'Promoção Especial','Promocao','*PROMOÇÃO ESPECIAL*\n\nOlá, *{nome_cliente}*!\n\nTemos uma oferta exclusiva para você!\n\nNão perca essa oportunidade de aproveitar nossos melhores preços e condições.\n\nEntre em contato agora mesmo e garanta a sua!\n\n*{empresa}*','{nome_cliente},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(12,'Lembrete de Cobrança','Cobranca','*Lembrete de Pagamento*\n\nOlá, *{nome_cliente}*!\n\nIdentificamos que o pagamento referente à *OS nº {num_os}* no valor de *{valor}* ainda está em aberto.\n\nAcesse o link abaixo para pagar:\n{link_cobranca}\n\nAceitamos PIX, Cartão de Crédito e Boleto.\n\nCaso já tenha efetuado o pagamento, por favor desconsidere esta mensagem.\n\nDúvidas? Estamos à disposição!\n\n*{empresa}*','{nome_cliente},{num_os},{valor},{link_cobranca},{empresa}','2026-06-26 17:56:28','2026-06-26 20:44:58'),(13,'Pagamento Confirmado','Confirmacao','*Pagamento Confirmado*\n\nOlá, *{nome_cliente}*!\n\nO pagamento da sua *Ordem de Serviço nº {num_os}* no valor de *{valor}* foi *confirmado com sucesso*!\n\nAgradecemos pela preferência e confiança em nossos serviços.\n\nQualquer dúvida, estamos à disposição.\n\nAtenciosamente,\n*{empresa}*','{nome_cliente},{num_os},{valor},{data_hora},{empresa}','2026-06-26 19:11:21','2026-06-26 20:44:58');
 /*!40000 ALTER TABLE `msg_templates` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -790,7 +803,7 @@ CREATE TABLE `os` (
   CONSTRAINT `fk_os_lancamentos1` FOREIGN KEY (`lancamento`) REFERENCES `lancamentos` (`idLancamentos`) ON DELETE NO ACTION ON UPDATE NO ACTION,
   CONSTRAINT `fk_os_tecnicos` FOREIGN KEY (`tecnico_id`) REFERENCES `tecnicos` (`idTecnicos`) ON DELETE SET NULL ON UPDATE CASCADE,
   CONSTRAINT `fk_os_usuarios1` FOREIGN KEY (`usuarios_id`) REFERENCES `usuarios` (`idUsuarios`) ON DELETE NO ACTION ON UPDATE NO ACTION
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -799,6 +812,7 @@ CREATE TABLE `os` (
 
 LOCK TABLES `os` WRITE;
 /*!40000 ALTER TABLE `os` DISABLE KEYS */;
+INSERT INTO `os` VALUES (1,'2026-06-01','2026-06-05','90 dias','Notebook Dell Inspiron 15','Lentidão extrema e travamentos constantes','Finalizado','Realizada a formatação com instalação de SSD de alta velocidade.','Substituído o HDD defeituoso por SSD Kingston 480GB e reinstalado o Windows 11 com todos os drivers.',300.00,19.00,19.00,'real',1,1,NULL,1,NULL,2),(2,'2026-06-10',NULL,'','Infraestrutura da Loja Física (Rede local)','Configurar novos pontos de acesso Wi-Fi e organizar cabos.','Em Andamento','Requer passagem de cabo de rede Cat6.','',379.90,0.00,0.00,NULL,2,1,NULL,0,NULL,1);
 /*!40000 ALTER TABLE `os` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -848,7 +862,7 @@ CREATE TABLE `produtos` (
   `saida` tinyint(1) DEFAULT NULL,
   `entrada` tinyint(1) DEFAULT NULL,
   PRIMARY KEY (`idProdutos`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -857,6 +871,7 @@ CREATE TABLE `produtos` (
 
 LOCK TABLES `produtos` WRITE;
 /*!40000 ALTER TABLE `produtos` DISABLE KEYS */;
+INSERT INTO `produtos` VALUES (1,'7891234567890','Roteador Wi-Fi TP-Link Archer C6','UN',120.00,220.00,50,5,0,1),(2,'7891234567891','Cabo de Rede Cat6 305m','CX',180.00,299.90,15,2,0,1),(3,'7891234567892','SSD Kingston 480GB SATA3','UN',110.00,199.00,30,3,0,1);
 /*!40000 ALTER TABLE `produtos` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -880,7 +895,7 @@ CREATE TABLE `produtos_os` (
   KEY `fk_produtos_os_produtos1` (`produtos_id`),
   CONSTRAINT `fk_produtos_os_os1` FOREIGN KEY (`os_id`) REFERENCES `os` (`idOs`) ON DELETE NO ACTION ON UPDATE NO ACTION,
   CONSTRAINT `fk_produtos_os_produtos1` FOREIGN KEY (`produtos_id`) REFERENCES `produtos` (`idProdutos`) ON DELETE NO ACTION ON UPDATE NO ACTION
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -889,6 +904,7 @@ CREATE TABLE `produtos_os` (
 
 LOCK TABLES `produtos_os` WRITE;
 /*!40000 ALTER TABLE `produtos_os` DISABLE KEYS */;
+INSERT INTO `produtos_os` VALUES (1,1,'SSD Kingston 480GB SATA3',199.00,1,3,199.00),(2,1,'Cabo de Rede Cat6 305m',299.90,2,2,299.90);
 /*!40000 ALTER TABLE `produtos_os` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -931,7 +947,7 @@ CREATE TABLE `servicos` (
   `descricao` varchar(45) DEFAULT NULL,
   `preco` decimal(10,2) NOT NULL,
   PRIMARY KEY (`idServicos`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -940,6 +956,7 @@ CREATE TABLE `servicos` (
 
 LOCK TABLES `servicos` WRITE;
 /*!40000 ALTER TABLE `servicos` DISABLE KEYS */;
+INSERT INTO `servicos` VALUES (1,'Formatação de Computador','Instalação de S.O., drivers e backup de dados',120.00),(2,'Configuração de Roteador / Rede Wi-Fi','Configuração de redes domésticas ou corporati',80.00),(3,'Instalação de Câmeras de Segurança (CFTV)','Instalação física e configuração de acesso re',150.00);
 /*!40000 ALTER TABLE `servicos` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -963,7 +980,7 @@ CREATE TABLE `servicos_os` (
   KEY `fk_servicos_os_servicos1` (`servicos_id`),
   CONSTRAINT `fk_servicos_os_os1` FOREIGN KEY (`os_id`) REFERENCES `os` (`idOs`) ON DELETE NO ACTION ON UPDATE NO ACTION,
   CONSTRAINT `fk_servicos_os_servicos1` FOREIGN KEY (`servicos_id`) REFERENCES `servicos` (`idServicos`) ON DELETE NO ACTION ON UPDATE NO ACTION
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -972,6 +989,7 @@ CREATE TABLE `servicos_os` (
 
 LOCK TABLES `servicos_os` WRITE;
 /*!40000 ALTER TABLE `servicos_os` DISABLE KEYS */;
+INSERT INTO `servicos_os` VALUES (1,'Formatação de Computador',1,120.00,1,1,120.00),(2,'Configuração de Roteador / Rede Wi-Fi',1,80.00,2,2,80.00);
 /*!40000 ALTER TABLE `servicos_os` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -999,7 +1017,7 @@ CREATE TABLE `tecnicos` (
   `foto` varchar(200) DEFAULT NULL,
   `criado_em` datetime DEFAULT current_timestamp(),
   PRIMARY KEY (`idTecnicos`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -1008,6 +1026,7 @@ CREATE TABLE `tecnicos` (
 
 LOCK TABLES `tecnicos` WRITE;
 /*!40000 ALTER TABLE `tecnicos` DISABLE KEYS */;
+INSERT INTO `tecnicos` VALUES (1,'Carlos Souza','234.567.890-11','(93) 99111-2222','carlos.tecnico@orixios.com.br','Rua 24 de Dezembro','789','Cidade Nova','Oriximiná','PA','68270-000','Técnico de Redes','Ativo',NULL,'2026-06-27 11:17:56'),(2,'Ana Paula Costa','345.678.901-22','(93) 99222-3333','ana.tecnica@orixios.com.br','Rua Barão do Rio Branco','321','Centro','Oriximiná','PA','68270-000','Técnica em Hardware','Ativo',NULL,'2026-06-27 11:17:56');
 /*!40000 ALTER TABLE `tecnicos` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1050,7 +1069,7 @@ CREATE TABLE `usuarios` (
 
 LOCK TABLES `usuarios` WRITE;
 /*!40000 ALTER TABLE `usuarios` DISABLE KEYS */;
-INSERT INTO `usuarios` VALUES (1,'Admin','MG-25.502.560','600.021.520-87','70005-115','Rua Acima','12','Alvorada','Teste','MG','admin@admin.com','$2y$12$t0/8dPU3Y3r1ZHNo3ft7UeKDm4shG11TsVREooH1MSDH9l02hgkL6','000000-0000','',1,'2026-06-26',1,'3000-01-01',NULL);
+INSERT INTO `usuarios` VALUES (1,'Admin','MG-25.502.560','517.565.356-39','01024-900','R. Cantareira','306','Centro Histórico de São Paulo','São Paulo','SP','admin@admin.com','$2y$10$lAW0AXb0JLZxR0yDdfcBcu3BN9c2AXKKjKTdug7Or0pr6cSGtgyGO','0000-0000','',1,'2018-09-09',1,'2030-01-01',NULL);
 /*!40000 ALTER TABLE `usuarios` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -1121,6 +1140,10 @@ LOCK TABLES `whatsapp_config` WRITE;
 /*!40000 ALTER TABLE `whatsapp_config` DISABLE KEYS */;
 /*!40000 ALTER TABLE `whatsapp_config` ENABLE KEYS */;
 UNLOCK TABLES;
+
+--
+-- Dumping routines for database 'mapos'
+--
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -1131,4 +1154,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-06-26 21:27:10
+-- Dump completed on 2026-06-27 15:51:42

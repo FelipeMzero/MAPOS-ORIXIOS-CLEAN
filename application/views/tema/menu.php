@@ -7,7 +7,7 @@
         <div class="title1" style="font-weight: 800; font-size: 1.6em; font-family: 'Outfit', sans-serif !important; 
             background: <?= ($configuration['app_theme'] == 'white' || $configuration['app_theme'] == 'whitegreen') ? 'linear-gradient(135deg, #1a1a24, #5a5a6a)' : 'linear-gradient(135deg, #ffffff, #a1a1b3)' ?>;
             -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
-            Orixi-OS
+            OrixiOs
         </div>
     </div>
     <a href="#" class="visible-phone">

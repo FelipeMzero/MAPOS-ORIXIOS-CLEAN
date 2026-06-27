@@ -8,6 +8,10 @@ class Usuarios extends Seeder
     {
         echo 'Running Usuarios Seeder';
 
+        $this->db->query('SET FOREIGN_KEY_CHECKS = 0;');
+        $this->db->where('idUsuarios', 1);
+        $this->db->delete($this->table);
+
         //seed records manually
         $data = [
             'idUsuarios' => 1,
@@ -30,6 +34,7 @@ class Usuarios extends Seeder
             'dataExpiracao' => '2030-01-01',
         ];
         $this->db->insert($this->table, $data);
+        $this->db->query('SET FOREIGN_KEY_CHECKS = 1;');
 
         echo PHP_EOL;
     }

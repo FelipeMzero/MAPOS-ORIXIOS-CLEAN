@@ -402,9 +402,9 @@
     <!--Footer-part-->
     <div class="row-fluid">
         <div id="footer" class="span12" style="padding: 10px">
-            <a class="pecolor" href="https://github.com/RamonSilva20/mapos" target="_blank">
-                <?= date('Y') ?> &copy; Ramon Silva - <?= $this->config->item('app_name') ?> - Versão: <?= $this->config->item('app_version'); ?>
-            </a>
+            <span class="pecolor">
+                <?= date('Y') ?> &copy; <?= $this->config->item('app_name') ?> - Versão: <?= $this->config->item('app_version'); ?>
+            </span>
         </div>
     </div>
 
