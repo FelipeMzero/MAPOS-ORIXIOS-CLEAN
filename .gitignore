@@ -41,3 +41,6 @@ docker/['*'
 # deploy keys
 deploy_key
 deploy_key.pub
+
+# dump logs
+dump_error.log
